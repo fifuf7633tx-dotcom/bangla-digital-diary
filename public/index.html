@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলা ডিজিটাল ডায়েরি</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📖 বাংলা ডিজিটাল ডায়েরি</h1>
+            <p>আপনার প্রতিদিনের সুখ-দুঃখ এবং স্মৃতির ভাণ্ডার</p>
+        </header>
+
+        <main>
+            <section class="note-form-section">
+                <h2>নতুন নোট লিখুন</h2>
+                <form id="diaryForm">
+                    <div class="form-group">
+                        <label for="title">শিরোনাম:</label>
+                        <input type="text" id="title" required placeholder="আজকের শিরোনাম এখানে লিখুন...">
+                    </div>
+                    <div class="form-group">
+                        <label for="content">আপনার কথা:</label>
+                        <textarea id="content" rows="5" required placeholder="আজকের দিনটি কেমন কাটল..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-save">সংরক্ষণ করুন</button>
+                </form>
+            </section>
+
+            <section class="notes-list-section">
+                <h2>আপনার ডায়েরির পাতাগুলি</h2>
+                <div id="notesContainer" class="notes-grid">
+                    <!-- ডায়েরি নোটস এখানে ডায়নামিকালি লোড হবে -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; ২০২৪ বাংলা ডিজিটাল ডায়েরি। সর্বস্বত্ব সংরক্ষিত।</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
